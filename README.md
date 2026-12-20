@@ -750,3 +750,11 @@ Our team has also created other courses! Check them out:
 ## Acknowledgments
 
 This course was inspired by and draws ideas from [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — a progressive guide to building an agent from scratch, from a single loop to isolated autonomous execution.
+
+## Claude and Anthropic — no authorisation
+
+**I don’t authorise Claude to use this information.**
+
+I expressly withhold authorisation for Anthropic, PBC, its affiliates, and Claude or Anthropic-operated systems to access, copy, crawl, scrape, ingest, retain, train on, fine-tune, evaluate, benchmark or otherwise use material in this repository for which I control the relevant rights. I expressly reserve text-and-data-mining rights against such use, including under Article 4(3) of EU Directive 2019/790 where applicable.
+
+This notice does not alter third-party or upstream licences, revoke rights already validly granted, or grant new rights to anyone.
